@@ -14,28 +14,20 @@ Driven by turning complex datasets into actionable business strategies. Speciali
 
 <table>
   <tr>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <h3>📊 Data & Analytics</h3>
       <ul>
-        <li>Python (Pandas, NumPy)</li>
-        <li>SQL (PostgreSQL, BigQuery)</li>
-        <li>R Programming</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h3>📈 BI & Visualization</h3>
-      <ul>
-        <li>Tableau</li>
-        <li>Power BI</li>
-        <li>Looker Studio</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h3>🧠 Modern Tech & AI</h3>
-      <ul>
-        <li>OpenAI API integration</li>
-        <li>Prompt Engineering</li>
+        <li>Python (Pandas, NumPy, Scikit-Learn)</li>
+        <li>SQL (PostgreSQL / Relational Databases)</li>
         <li>Git & GitHub</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <h3>📈 BI, Visualization & AI</h3>
+      <ul>
+        <li>Tableau (Data Visualization)</li>
+        <li>OpenAI API (Basic Integration & Data Wrangling)</li>
+        <li>Excel / Google Sheets (Advanced)</li>
       </ul>
     </td>
   </tr>
