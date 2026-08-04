@@ -38,7 +38,7 @@ Driven by turning complex datasets into actionable business strategies. Speciali
 ## 🚀 Featured Projects
 *(These projects showcase how I solve real business problems)*
 
-*   **🤖 [AI-Driven Customer Sentiment Analysis](LINK_DO_SEU_PROJETO_1):** An automated NLP pipeline using Python and Open-Source Transformers (DistilBERT/Hugging Face) to analyze and categorize e-commerce customer reviews, turning unstructured text into a strategic Tableau business dashboard.
+*   **🤖 [AI-Driven Customer Sentiment Analysis](LINK_DO_SEU_PROJETO_1):** An automated NLP pipeline using Python and Hugging Face Transformers (DistilBERT) to analyze e-commerce customer reviews, detect rating drift, and deliver an interactive executive Tableau dashboard.
 *   **📉 [E-commerce Churn Prediction Dashboard](LINK_DO_SEU_PROJETO_2):** A predictive model built with SQL and Python (Scikit-Learn) integrated into Tableau to identify at-risk customers and improve retention strategies.
 
 ---
